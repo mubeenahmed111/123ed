@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Student Registration Form</title>
+
+<style>
+
+body {
+
+    font-family: Arial;
+
+    background-color: #eef2f7;
+
+}
+
+.container {
+
+    width: 420px;
+
+    margin: 60px auto;
+
+    padding: 25px;
+
+    background: white;
+
+    border-radius: 10px;
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+
+}
+
+h2 {
+
+    text-align: center;
+
+}
+
+label {
+
+    display: block;
+
+    margin-top: 12px;
+
+    font-weight: bold;
+
+}
+
+input, select {
+
+    width: 100%;
+
+    padding: 8px;
+
+    margin-top: 5px;
+
+    border-radius: 6px;
+
+    border: 1px solid #ccc;
+
+}
+
+.radio-group {
+
+    margin-top: 10px;
+
+}
+
+button {
+
+    width: 100%;
+
+    margin-top: 20px;
+
+    padding: 10px;
+
+    background: #2c3e50;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+}
+
+button:hover {
+
+    background: #1a252f;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Student Registration</h2>
+
+    <form>
+
+        <label>Full Name:</label>
+
+        <input type="text" name="name" required>
+
+        <label>Roll Number:</label>
+
+        <input type="text" name="roll" required>
+
+        <label>Email:</label>
+
+        <input type="email" name="email">
+
+        <label>Date of Birth:</label>
+
+        <input type="date" name="dob">
+
+        <label>Program:</label>
+
+        <select name="program">
+
+            <option>BS-CS</option>
+
+            <option>BS-SE</option>
+
+            <option>BS-IT</option>
+
+        </select>
+
+        <label>Student Type:</label>
+
+        <div class="radio-group">
+
+            <input type="radio" name="type" value="full"> Full-Time
+
+            <input type="radio" name="type" value="part"> Part-Time
+
+        </div>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+</div>
+
+</body>
+
+</html>
